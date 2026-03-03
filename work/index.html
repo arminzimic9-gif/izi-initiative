@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What We Do - iZi Initiative</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-deep-black text-white">
+
+  <!-- HEADER -->
+  <header class="site-header" style="background:var(--deep-black);">
+    <div class="header-inner container-large">
+      <div class="logo">
+        <a href="/">iZi Initiative</a>
+      </div>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="/about">Who We Are</a></li>
+          <li><a href="/work">What We Do</a></li>
+          <li><a href="/projects">Projects</a></li>
+          <li><a href="/stories">Success Stories</a></li>
+          <li><a href="/news">News</a></li>
+          <li><a href="/partners">Partners</a></li>
+          <li><a href="/resources">Resources</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a href="#contact" class="btn btn-red" aria-label="Get Involved with iZi">Get Involved <i
+            data-lucide="arrow-right" style="width:16px;height:16px;margin-left:0.5rem;vertical-align:-2px;"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: var(--header-height);">
+    <section class="page-header"
+      style="background:var(--deep-black); border-bottom: 1px solid #222; padding: 6rem 0 3rem;">
+      <div class="container-large">
+        <h1 style="font-size: clamp(3rem, 6vw, 5rem); color: var(--pure-white);">What We Do</h1>
+      </div>
+    </section>
+
+
+    <section class="section-padding bg-deep-black text-white">
+      <div class="container-large">
+        <h2 class="section-badge">Our Focus Areas</h2>
+        <p style="font-size: 1.25rem; max-width: 900px; margin-bottom: 4rem; line-height: 1.8;">We focus on designing
+          high-quality and meaningful sport-based activities that create opportunities for connection, learning,
+          confidence-building, and leadership.</p>
+
+        <div class="cards-grid-3" style="gap: 2rem; margin-bottom: 6rem;">
+
+          <!-- Focus Area 1 -->
+          <div class="action-card bg-dark-gray"
+            style="border: 1px solid var(--dark-gray); background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://i.ibb.co/cchr1Ry2/9P0A2989.jpg') center/cover no-repeat; display: flex; flex-direction: column;">
+            <i data-lucide="users" style="width:32px;height:32px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Inclusive Sport</h3>
+            <p style="font-size: 1rem; opacity: 0.8; margin-bottom: 2rem;">We use sport as a tool to build empathy,
+              understanding, and cooperation.</p>
+            <a href="#" class="card-link" data-modal-target="#modal-inclusive"
+              style="color:var(--izi-red); font-weight:bold; text-transform:uppercase; font-size:0.9rem; margin-top:auto;">Read
+              More <i data-lucide="arrow-right"
+                style="width:16px;height:16px;vertical-align:-2px;margin-left:4px;"></i></a>
+          </div>
+
+          <!-- Focus Area 2 -->
+          <div class="action-card bg-dark-gray"
+            style="border: 1px solid var(--dark-gray); background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://i.ibb.co/0RDnsbmY/9P0A3303.jpg') center/cover no-repeat; display: flex; flex-direction: column;">
+            <i data-lucide="globe" style="width:32px;height:32px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Cross-Community Engagement</h3>
+            <p style="font-size: 1rem; opacity: 0.8; margin-bottom: 2rem;">We create opportunities for youth to interact
+              and build trust, challenging segregation.</p>
+            <a href="#" class="card-link" data-modal-target="#modal-community"
+              style="color:var(--izi-red); font-weight:bold; text-transform:uppercase; font-size:0.9rem; margin-top:auto;">Read
+              More <i data-lucide="arrow-right"
+                style="width:16px;height:16px;vertical-align:-2px;margin-left:4px;"></i></a>
+          </div>
+
+          <!-- Focus Area 3 -->
+          <div class="action-card bg-dark-gray"
+            style="border: 1px solid var(--dark-gray); background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://i.ibb.co/9kyNPB4T/9P0A8442.jpg') center/cover no-repeat; display: flex; flex-direction: column;">
+            <i data-lucide="shield" style="width:32px;height:32px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Gender Equality</h3>
+            <p style="font-size: 1rem; opacity: 0.8; margin-bottom: 2rem;">We work to remove barriers that limit girls'
+              and young women’s participation in sport.</p>
+            <a href="#" class="card-link" data-modal-target="#modal-gender"
+              style="color:var(--izi-red); font-weight:bold; text-transform:uppercase; font-size:0.9rem; margin-top:auto;">Read
+              More <i data-lucide="arrow-right"
+                style="width:16px;height:16px;vertical-align:-2px;margin-left:4px;"></i></a>
+          </div>
+
+          <!-- Focus Area 4 -->
+          <div class="action-card bg-dark-gray"
+            style="border: 1px solid var(--dark-gray); background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1544365558-35aa4afcf11f?q=80&w=800&auto=format&fit=crop') center/cover no-repeat; display: flex; flex-direction: column;">
+            <i data-lucide="lightbulb" style="width:32px;height:32px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Youth Participation</h3>
+            <p style="font-size: 1rem; opacity: 0.8; margin-bottom: 2rem;">We invest in young people as leaders,
+              coaches, and advocates for equal communities.</p>
+            <a href="#" class="card-link" data-modal-target="#modal-youth"
+              style="color:var(--izi-red); font-weight:bold; text-transform:uppercase; font-size:0.9rem; margin-top:auto;">Read
+              More <i data-lucide="arrow-right"
+                style="width:16px;height:16px;vertical-align:-2px;margin-left:4px;"></i></a>
+          </div>
+
+          <!-- Focus Area 5 -->
+          <div class="action-card bg-dark-gray"
+            style="border: 1px solid var(--dark-gray); background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1508344928928-71372ec0b6dc?q=80&w=800&auto=format&fit=crop') center/cover no-repeat; display: flex; flex-direction: column;">
+            <i data-lucide="handshake" style="width:32px;height:32px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Community Partnerships</h3>
+            <p style="font-size: 1rem; opacity: 0.8; margin-bottom: 2rem;">We work hand-in-hand to strengthen networks
+              and build long-term local impact.</p>
+            <a href="#" class="card-link" data-modal-target="#modal-partners"
+              style="color:var(--izi-red); font-weight:bold; text-transform:uppercase; font-size:0.9rem; margin-top:auto;">Read
+              More <i data-lucide="arrow-right"
+                style="width:16px;height:16px;vertical-align:-2px;margin-left:4px;"></i></a>
+          </div>
+
+        </div>
+
+        <!-- Modals for Focus Areas -->
+        <div id="modal-inclusive" class="modal-overlay">
+          <div class="modal-content">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <i data-lucide="users" style="width:40px;height:40px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 2rem; margin-bottom: 1rem;">1. Inclusive Sport</h3>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9;">We use sport as a tool to build empathy,
+              understanding, and cooperation. Our activities go beyond play - they support learning, connection, and
+              positive transformation in communities.</p>
+          </div>
+        </div>
+
+        <div id="modal-community" class="modal-overlay">
+          <div class="modal-content">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <i data-lucide="globe" style="width:40px;height:40px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 2rem; margin-bottom: 1rem;">2. Inter and Cross-Community Engagement and Dialogue</h3>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9;">We create opportunities for children and young
+              people from different backgrounds to meet, interact, and build trust. By bringing communities together in
+              shared spaces, we challenge segregation and strengthen social cohesion.</p>
+          </div>
+        </div>
+
+        <div id="modal-gender" class="modal-overlay">
+          <div class="modal-content">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <i data-lucide="shield" style="width:40px;height:40px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 2rem; margin-bottom: 1rem;">3. Gender Equality and Women’s Empowerment in Sport</h3>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9;">We work to remove barriers that limit girls'
+              and young women’s participation in sport. Through dedicated programmes, safe environments, and strong role
+              models, we support confidence, equal access, and leadership pathways.</p>
+          </div>
+        </div>
+
+        <div id="modal-youth" class="modal-overlay">
+          <div class="modal-content">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <i data-lucide="lightbulb" style="width:40px;height:40px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 2rem; margin-bottom: 1rem;">4. Youth Participation and Capacity Building</h3>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9;">We invest in young people as leaders,
+              facilitators, coaches, and advocates for more equal communities. Many begin as participants and grow into
+              active changemakers who carry these values into their communities.</p>
+          </div>
+        </div>
+
+        <div id="modal-partners" class="modal-overlay">
+          <div class="modal-content">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <i data-lucide="handshake" style="width:40px;height:40px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 2rem; margin-bottom: 1rem;">5. Community Partnerships and Sustainable Local Impact
+            </h3>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9;">We work hand-in-hand with sports schools,
+              clubs, municipalities, and civil society organizations to strengthen networks and build long-term
+              solutions. Our approach ensures that inclusive practice continues beyond individual events or project
+              cycles.</p>
+          </div>
+        </div>
+
+        <hr style="border:0;height:1px;background:#333;margin:4rem 0;">
+
+      </div>
+    </section>
+
+    <!-- OUR APPROACH (Interactive Scroll Timeline, White Background) -->
+    <section class="section-padding bg-pure-white text-dark">
+      <div class="container-large">
+        <div style="text-align: center; margin-bottom: 4rem; position: relative;">
+          <h2 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 3rem; color: var(--deep-black);">Our Approach
+          </h2>
+          <p
+            style="font-size: 1.5rem; max-width: 900px; margin: 0 auto 6rem; line-height: 1.8; color: var(--dark-gray);">
+            We work with what communities already have. Mixed-gender teams, play-based learning, and clear safety rules
+            make sessions fun and fair. We train coaches and teachers to run inclusive activities and offer small grants
+            so local ideas turn into real programs.
+          </p>
+
+          <div class="timeline-container" id="timeline-container"
+            style="position: relative; max-width: 1000px; margin: 0 auto; text-align: left;">
+
+            <!-- Vertical Background Line -->
+            <div
+              style="position: absolute; left: 50%; top: 0; bottom: 0; width: 4px; background: rgba(0,0,0,0.1); transform: translateX(-50%); z-index: 1;">
+            </div>
+
+            <!-- Vertical Scroll Fill Line -->
+            <div id="timeline-fill"
+              style="position: absolute; left: 50%; top: 0; width: 4px; background: var(--izi-red); transform: translateX(-50%); z-index: 2; height: 0%; transition: height 0.1s ease-out;">
+            </div>
+
+            <!-- Step 1 (Left) -->
+            <div class="timeline-item"
+              style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4rem; width: 100%;">
+              <div style="width: 45%; text-align: right; padding-right: 3rem;">
+                <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--deep-black);">Play-based learning</h3>
+                <p style="font-size: 1.25rem; line-height: 1.7; color: var(--dark-gray);">Fun and engagement first, with
+                  lessons embedded in games and activities.</p>
+              </div>
+              <div class="timeline-dot"
+                style="width: 32px; height: 32px; background: var(--pure-white); border-radius: 50%; border: 4px solid var(--izi-red); z-index: 3; transition: transform 0.3s ease, background 0.3s ease; transform-origin: center;">
+              </div>
+              <div style="width: 45%;"></div>
+            </div>
+
+            <!-- Step 2 (Right) -->
+            <div class="timeline-item"
+              style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4rem; width: 100%; flex-direction: row-reverse;">
+              <div style="width: 45%; text-align: left; padding-left: 3rem;">
+                <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--deep-black);">Mixed-gender teams & safe
+                  spaces</h3>
+                <p style="font-size: 1.25rem; line-height: 1.7; color: var(--dark-gray);">Creating environments where
+                  everyone feels welcome and respected, regardless of gender or background.</p>
+              </div>
+              <div class="timeline-dot"
+                style="width: 32px; height: 32px; background: var(--pure-white); border-radius: 50%; border: 4px solid var(--izi-red); z-index: 3; transition: transform 0.3s ease, background 0.3s ease; transform-origin: center;">
+              </div>
+              <div style="width: 45%;"></div>
+            </div>
+
+            <!-- Step 3 (Left) -->
+            <div class="timeline-item"
+              style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4rem; width: 100%;">
+              <div style="width: 45%; text-align: right; padding-right: 3rem;">
+                <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--deep-black);">Train-the-trainer</h3>
+                <p style="font-size: 1.25rem; line-height: 1.7; color: var(--dark-gray);">Building local capacity for
+                  coaches and teachers to sustain inclusive practices long-term.</p>
+              </div>
+              <div class="timeline-dot"
+                style="width: 32px; height: 32px; background: var(--pure-white); border-radius: 50%; border: 4px solid var(--izi-red); z-index: 3; transition: transform 0.3s ease, background 0.3s ease; transform-origin: center;">
+              </div>
+              <div style="width: 45%;"></div>
+            </div>
+
+            <!-- Step 4 (Right) -->
+            <div class="timeline-item"
+              style="display: flex; justify-content: space-between; align-items: center; width: 100%; flex-direction: row-reverse;">
+              <div style="width: 45%; text-align: left; padding-left: 3rem;">
+                <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--deep-black);">Micro-grants</h3>
+                <p style="font-size: 1.25rem; line-height: 1.7; color: var(--dark-gray);">Supporting community-driven
+                  initiatives with seed funding and mentorship to turn ideas into local actions.</p>
+              </div>
+              <div class="timeline-dot"
+                style="width: 32px; height: 32px; background: var(--pure-white); border-radius: 50%; border: 4px solid var(--izi-red); z-index: 3; transition: transform 0.3s ease, background 0.3s ease; transform-origin: center;">
+              </div>
+              <div style="width: 45%;"></div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      // Scroll functionality for Timeline
+      document.addEventListener('DOMContentLoaded', function () {
+        const timelineContainer = document.getElementById('timeline-container');
+        const timelineFill = document.getElementById('timeline-fill');
+        const timelineDots = document.querySelectorAll('.timeline-dot');
+
+        if (timelineContainer && timelineFill) {
+          window.addEventListener('scroll', function () {
+            const containerRect = timelineContainer.getBoundingClientRect();
+            // Start filling when the top of the container is somewhat visible
+            const startOffset = window.innerHeight * 0.7;
+
+            // Pixels scrolled "into" the timeline container
+            let scrolled = startOffset - containerRect.top;
+
+            // Calculate percentage
+            let percentage = (scrolled / containerRect.height) * 100;
+
+            // Clamp between 0 and 100
+            percentage = Math.max(0, Math.min(percentage, 100));
+
+            timelineFill.style.height = percentage + '%';
+
+            // Active state for dots
+            timelineDots.forEach((dot) => {
+              const dotRect = dot.getBoundingClientRect();
+              if (dotRect.top < startOffset) {
+                dot.style.background = 'var(--izi-red)';
+              } else {
+                dot.style.background = 'var(--pure-white)';
+              }
+            });
+          });
+        }
+      });
+    </script>
+
+    <style>
+      .timeline-item {
+        transition: opacity 0.3s, transform 0.3s;
+        cursor: default;
+      }
+
+      .timeline-item:hover .timeline-dot {
+        transform: scale(1.3);
+        box-shadow: 0 0 15px rgba(200, 16, 46, 0.4);
+      }
+
+      .timeline-item:hover h3 {
+        color: var(--izi-red) !important;
+        transition: color 0.3s;
+      }
+
+      @media (max-width: 768px) {
+
+        .timeline-container>div:nth-child(1),
+        .timeline-container>div:nth-child(2) {
+          left: 24px !important;
+        }
+
+        .timeline-item {
+          flex-direction: row !important;
+          justify-content: flex-start !important;
+        }
+
+        .timeline-item>div:first-child {
+          width: calc(100% - 60px) !important;
+          text-align: left !important;
+          padding-right: 0 !important;
+          padding-left: 2rem !important;
+          order: 3;
+        }
+
+        .timeline-item>div:last-child {
+          display: none;
+        }
+
+        .timeline-item>.timeline-dot {
+          order: 1;
+          margin-left: 10px;
+        }
+      }
+    </style>
+
+    <!-- PROGRAMMATIC ACTIVITIES (Back to dark) -->
+    <section class="section-padding bg-deep-black text-white">
+      <div class="container-large">
+        <h2 class="section-badge" style="margin-top: 2rem;">Programmatic Activities</h2>
+        <h2 class="section-title">Programmatic Activities</h2>
+
+        <!-- Programmatic Activities Grid -->
+        <div class="cards-grid-3" style="gap: 2rem; margin-bottom: 6rem;">
+
+          <!-- Card 1 -->
+          <div class="action-card bg-dark-gray"
+            style="border: 1px solid var(--dark-gray); background: var(--dark-gray); display: flex; flex-direction: column;">
+            <i data-lucide="book-open" style="width:32px;height:32px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Education, trainings & capacity building</h3>
+            <p style="font-size: 1rem; opacity: 0.8; margin-bottom: 2rem;">Trainings for coaches, trainers and
+              facilitators (ToT) & Workshops for children and youth.</p>
+            <a href="#" class="card-link" data-modal-target="#modal-prog-edu"
+              style="color:var(--izi-red); font-weight:bold; text-transform:uppercase; font-size:0.9rem; margin-top:auto;">Read
+              More <i data-lucide="arrow-right"
+                style="width:16px;height:16px;vertical-align:-2px;margin-left:4px;"></i></a>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="action-card bg-dark-gray"
+            style="border: 1px solid var(--dark-gray); background: var(--dark-gray); display: flex; flex-direction: column;">
+            <i data-lucide="calendar" style="width:32px;height:32px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Community Sport Programmes & Festivals</h3>
+            <p style="font-size: 1rem; opacity: 0.8; margin-bottom: 2rem;">Mini Van Tour, Girls' Football Festival, and
+              3x3 Streetball Camp.</p>
+            <a href="#" class="card-link" data-modal-target="#modal-prog-fest"
+              style="color:var(--izi-red); font-weight:bold; text-transform:uppercase; font-size:0.9rem; margin-top:auto;">Read
+              More <i data-lucide="arrow-right"
+                style="width:16px;height:16px;vertical-align:-2px;margin-left:4px;"></i></a>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="action-card bg-dark-gray"
+            style="border: 1px solid var(--dark-gray); background: var(--dark-gray); display: flex; flex-direction: column;">
+            <i data-lucide="rocket" style="width:32px;height:32px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Youth participation & local actions</h3>
+            <p style="font-size: 1rem; opacity: 0.8; margin-bottom: 2rem;">Startup Pool, Youth panels, peer learning,
+              and advocacy campaigns.</p>
+            <a href="#" class="card-link" data-modal-target="#modal-prog-youth"
+              style="color:var(--izi-red); font-weight:bold; text-transform:uppercase; font-size:0.9rem; margin-top:auto;">Read
+              More <i data-lucide="arrow-right"
+                style="width:16px;height:16px;vertical-align:-2px;margin-left:4px;"></i></a>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="action-card bg-dark-gray"
+            style="border: 1px solid var(--dark-gray); background: var(--dark-gray); display: flex; flex-direction: column;">
+            <i data-lucide="message-circle"
+              style="width:32px;height:32px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Dialogue, networking & cooperation</h3>
+            <p style="font-size: 1rem; opacity: 0.8; margin-bottom: 2rem;">Roundtables and Conferences for local and
+              regional actors.</p>
+            <a href="#" class="card-link" data-modal-target="#modal-prog-dialogue"
+              style="color:var(--izi-red); font-weight:bold; text-transform:uppercase; font-size:0.9rem; margin-top:auto;">Read
+              More <i data-lucide="arrow-right"
+                style="width:16px;height:16px;vertical-align:-2px;margin-left:4px;"></i></a>
+          </div>
+
+        </div>
+
+        <!-- MODALS FOR PROGRAMMATIC ACTIVITIES -->
+
+        <!-- Modal 1: Education -->
+        <div id="modal-prog-edu" class="modal-overlay">
+          <div class="modal-content" style="max-width: 900px;">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <i data-lucide="book-open" style="width:40px;height:40px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 2.5rem; margin-bottom: 2rem; color: var(--izi-red);">1. Education, trainings &
+              capacity building</h3>
+
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--pure-white);">Trainings for coaches,
+              trainers and facilitators (ToT)</h4>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9; margin-bottom: 2rem;">As part of our
+              educational program, we are organizing a fairplay training seminar designed for those working on the field
+              with children and youth. This seminar brings together youth sports coaches, teachers, educators, and
+              activists from Bosnia and Herzegovina, Montenegro, Serbia, and Austria to enhance their skills in
+              promoting human rights through sport. The primary goal is to provide skills with profound knowledge and
+              practical tools to work on themes such as reconciliation, gender equality, human rights, and social
+              inclusion. We aim to empower participants to recognize and combat discrimination and to use sports as a
+              medium for dialogue. Following the training, participants become 'multipliers' who transfer the acquired
+              knowledge to their local communities. Trained professionals will later lead Fairplay workshops for
+              children and youth. This seminar is not just about education it is about creating a sustainable regional
+              network of experts.</p>
+
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--pure-white);">Workshops for children and
+              youth</h4>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9; margin-bottom: 3rem;">Fairplay workshops are
+              designed for children and young people (aged 10-16) who want to learn about sport in a completely new way.
+              Through this program, the sports field becomes an outdoor classroom where key social topics are addressed
+              through games and exercises. In the workshops, we use a methodology that combines practical exercises
+              designed to lead to further discussion and education on human rights, gender equality, reconciliation, and
+              social inclusion. The workshops are conducted by coaches and trained 'multipliers' who have undergone
+              intensive training. In our workshops, participants do not only learn how to score a goal, but how to
+              become advocates for equality and solidarity. Fairplay on the field is the first step toward Fairplay in
+              society!</p>
+
+            <div
+              style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 2rem;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+1" alt="Placeholder 1"
+                style="width: 100%; border-radius: 8px;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+2" alt="Placeholder 2"
+                style="width: 100%; border-radius: 8px;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+3" alt="Placeholder 3"
+                style="width: 100%; border-radius: 8px;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+4" alt="Placeholder 4"
+                style="width: 100%; border-radius: 8px;">
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal 2: Community Sport -->
+        <div id="modal-prog-fest" class="modal-overlay">
+          <div class="modal-content" style="max-width: 900px;">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <i data-lucide="calendar" style="width:40px;height:40px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 2.5rem; margin-bottom: 2rem; color: var(--izi-red);">2. Community Sport Programmes &
+              Festivals</h3>
+
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--pure-white);">Mini Van Tour</h4>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9; margin-bottom: 2rem;">The Mini Van Tour (MVT)
+              is one of IZI's core programmes and a format we have been developing continuously since 2018. What started
+              as a simple idea, to bring sport directly into communities that rarely have access to inclusive
+              activities, has grown into a long-term, mobile programme implemented across Bosnia and Herzegovina and the
+              Western Balkans. MVT is an outreach-based programme that brings sport, play and learning into public
+              space. We arrive with a van full of sports equipment, games and ideas, and together with local partners
+              turn town squares, parks, school yards and neighbourhood spaces into temporary, inclusive play zones that
+              are open, visible and welcoming to everyone. All MVT activities are inclusive and non-competitive. There
+              are no winners, rankings or eliminations.</p>
+
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--pure-white);">Girls' Football Festival</h4>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9; margin-bottom: 2rem;">The Girls' Football
+              Festival (GFF) is a regional programme that uses football as a space for connection, learning, and
+              empowerment for girls. It is designed to create safe and inclusive environments where participants can
+              play and grow together. Through sport and accompanying educational activities, GFF promotes equality,
+              confidence, and cooperation, while simultaneously challenging the social barriers that limit girls'
+              participation in sport.</p>
+
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--pure-white);">3x3 Streetball Camp / 3x3
+              basketball festival</h4>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9; margin-bottom: 3rem;">Building on years of
+              experience in inclusive sport initiatives, IZI continues to expand its methodology beyond football. The
+              3x3 Streetball Camp translates the same principles into new contexts. Held in Sarajevo, the first camp
+              brought together more than 150 young participants who were intentionally placed into mixed teams,
+              combining boys and girls across national, ethnic and local lines. The camp concluded with a friendly
+              tournament where every team included girls on the court at all times, reinforcing gender inclusion and
+              fair play.</p>
+
+            <div
+              style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 2rem;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+1" alt="Placeholder 1"
+                style="width: 100%; border-radius: 8px;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+2" alt="Placeholder 2"
+                style="width: 100%; border-radius: 8px;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+3" alt="Placeholder 3"
+                style="width: 100%; border-radius: 8px;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+4" alt="Placeholder 4"
+                style="width: 100%; border-radius: 8px;">
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal 3: Youth Participation -->
+        <div id="modal-prog-youth" class="modal-overlay">
+          <div class="modal-content" style="max-width: 900px;">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <i data-lucide="rocket" style="width:40px;height:40px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 2.5rem; margin-bottom: 2rem; color: var(--izi-red);">3. Youth participation & local
+              actions</h3>
+
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--pure-white);">Startup Pool</h4>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9; margin-bottom: 2rem;">Start-Up Pool is a
+              programme that supports the development of innovative sport-based initiatives that contribute to social
+              inclusion, equality and intercultural dialogue. It strengthens grassroots efforts and encourages locally
+              driven solutions that respond to real social needs through targeted financial support and programme
+              guidance.</p>
+
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--pure-white);">Youth panels and peer learning
+              activities</h4>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9; margin-bottom: 2rem;">These activities create
+              structured spaces where young people can actively contribute, share perspectives and learn from one
+              another. Youth panels bring together young people from different backgrounds. Peer learning supports
+              confidence building, communication skills and cooperation, while reinforcing the value of mutual respect.
+            </p>
+
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--pure-white);">Awareness and advocacy
+              campaigns</h4>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9; margin-bottom: 3rem;">IZI develops awareness
+              and advocacy campaigns that make our work and values visible beyond the playing field. Our campaigns grow
+              out of programmes such as the Mini Van Tour and Girls' Football Festival. We use a mix of digital
+              communication, creative content, and public events to reach different audiences and promote fairer
+              practices and inclusive policies.</p>
+
+            <div
+              style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 2rem;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+1" alt="Placeholder 1"
+                style="width: 100%; border-radius: 8px;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+2" alt="Placeholder 2"
+                style="width: 100%; border-radius: 8px;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+3" alt="Placeholder 3"
+                style="width: 100%; border-radius: 8px;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+4" alt="Placeholder 4"
+                style="width: 100%; border-radius: 8px;">
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal 4: Dialogue -->
+        <div id="modal-prog-dialogue" class="modal-overlay">
+          <div class="modal-content" style="max-width: 900px;">
+            <button class="modal-close"><i data-lucide="x"></i></button>
+            <i data-lucide="message-circle"
+              style="width:40px;height:40px;color:var(--izi-red);margin-bottom:1.5rem;"></i>
+            <h3 style="font-size: 2.5rem; margin-bottom: 2rem; color: var(--izi-red);">4. Dialogue, networking &
+              cooperation</h3>
+
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--pure-white);">Roundtables</h4>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9; margin-bottom: 2rem;">IZI organises roundtables
+              as focused spaces for open discussion and exchange between local and regional actors working in sport,
+              youth and community development. These gatherings are designed to be practical and participatory,
+              encouraging honest dialogue.</p>
+
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--pure-white);">Conferences</h4>
+            <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.9; margin-bottom: 3rem;">Conferences provide
+              broader platforms for learning, visibility and advocacy. They connect grassroots experience with regional
+              and international perspectives around shared themes such as inclusive sport, women's football, youth
+              participation and fair play.</p>
+
+            <div
+              style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 2rem;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+1" alt="Placeholder 1"
+                style="width: 100%; border-radius: 8px;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+2" alt="Placeholder 2"
+                style="width: 100%; border-radius: 8px;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+3" alt="Placeholder 3"
+                style="width: 100%; border-radius: 8px;">
+              <img src="https://via.placeholder.com/400x300/333/777?text=Image+4" alt="Placeholder 4"
+                style="width: 100%; border-radius: 8px;">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <footer id="contact" class="global-footer">
+    <div class="container-large">
+      <div class="footer-grid">
+
+        <!-- Contact Info -->
+        <div class="footer-contact">
+          <h2 class="footer-heading">Get in Touch</h2>
+          <address class="contact-details">
+            <p><a href="mailto:office@izi.ba" style="display:flex;align-items:center;gap:0.5rem;"><i data-lucide="mail"
+                  style="width:18px;height:18px;"></i> office@izi.ba</a></p>
+            <p style="display:flex;align-items:center;gap:0.5rem;margin-top:0.5rem;"><i data-lucide="map-pin"
+                style="width:18px;height:18px;"></i> Sarajevo, Bosnia and Herzegovina</p>
+          </address>
+          <div class="social-links" style="margin-top:2rem;">
+            <a href="https://www.instagram.com/izi.inicijativa/" target="_blank" aria-label="Instagram"
+              style="display:flex;align-items:center;gap:0.5rem;"><i data-lucide="instagram"
+                style="width:20px;height:20px;"></i> Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"
+              style="display:flex;align-items:center;gap:0.5rem;"><i data-lucide="facebook"
+                style="width:20px;height:20px;"></i> Facebook</a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="footer-form-container">
+          <form class="contact-form" action="#" method="POST">
+            <div class="form-group">
+              <label for="name" class="sr-only">Name</label>
+              <input type="text" id="name" name="name" placeholder="Name" required aria-required="true">
+            </div>
+            <div class="form-group">
+              <label for="email" class="sr-only">Email</label>
+              <input type="email" id="email" name="email" placeholder="Email" required aria-required="true">
+            </div>
+            <div class="form-group full-width">
+              <label for="message" class="sr-only">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Message" required
+                aria-required="true"></textarea>
+            </div>
+            <button type="submit" class="btn btn-red form-submit" style="color:white !important;">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Legal & Copyright -->
+      <div class="footer-bottom">
+        <p class="microcopy">Built with communities across Bosnia and Herzegovina. &copy; 2026 iZi Initiative. All
+          rights reserved.</p>
+        <div class="legal-links">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/transparency">Transparency</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+
+    // Custom Modal Logic for Programmatic Activities
+    document.addEventListener('DOMContentLoaded', () => {
+      const progLinks = document.querySelectorAll('.cards-grid-3 .card-link');
+      const modals = document.querySelectorAll('.modal-overlay');
+      const closeBtns = document.querySelectorAll('.modal-close');
+
+      // Open specific modal
+      progLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopPropagation(); // Prevent global scripts from catching this click
+          const targetId = link.getAttribute('data-modal-target');
+          if (targetId) {
+            const modal = document.querySelector(targetId);
+            if (modal) {
+              modal.classList.add('active');
+              document.body.style.overflow = 'hidden';
+            }
+          }
+        });
+      });
+
+      // Close modals
+      closeBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          modals.forEach(m => m.classList.remove('active'));
+          document.body.style.overflow = '';
+        });
+      });
+
+      // Close on outside click
+      modals.forEach(modal => {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) {
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>

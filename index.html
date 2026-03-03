@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iZi Initiative | Inclusion through Sport in Bosnia and Herzegovina</title>
+  <meta name="description"
+    content="iZi uses sport to build inclusion, equality, and youth leadership across Bosnia and Herzegovina.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+  <!-- Swiper JS CSS for News Slider -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Schema.org Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "iZi Initiative",
+    "description": "iZi uses sport to build inclusion, equality, and youth leadership across Bosnia and Herzegovina.",
+    "url": "https://www.izi.ba",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Sarajevo",
+      "addressCountry": "Bosnia and Herzegovina"
+    }
+  }
+  </script>
+</head>
+
+<body class="bg-deep-black text-white">
+
+  <!-- HEADER -->
+  <header class="site-header" style="background:var(--deep-black);">
+    <div class="header-inner container-large">
+      <div class="logo">
+        <a href="/">iZi Initiative</a>
+      </div>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="/about">Who We Are</a></li>
+          <li><a href="/work">What We Do</a></li>
+          <li><a href="/projects">Projects</a></li>
+          <li><a href="/stories">Success Stories</a></li>
+          <li><a href="/news">News</a></li>
+          <li><a href="/partners">Partners</a></li>
+          <li><a href="/resources">Resources</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a href="#contact" class="btn btn-red" aria-label="Get Involved with iZi">Get Involved <i
+            data-lucide="arrow-right" style="width:16px;height:16px;margin-left:0.5rem;vertical-align:-2px;"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="cinematic-hero">
+      <div class="hero-bg">
+        <video autoplay loop muted playsinline class="hero-media" aria-hidden="true"
+          poster="https://images.unsplash.com/photo-1518659714399-65eb60f85ebb?q=80&w=2669&auto=format&fit=crop">
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+          <img src="https://images.unsplash.com/photo-1518659714399-65eb60f85ebb?q=80&w=2669&auto=format&fit=crop"
+            alt="Mixed-gender youth playing football at an inclusive training in Sarajevo.">
+        </video>
+        <div class="overlay-gradient"></div>
+      </div>
+
+      <div class="hero-content container-large">
+        <div class="hero-text-wrapper">
+          <h1 class="hero-title">Sport that unites.<br>Communities that last.</h1>
+          <p class="hero-subtitle" style="font-size: 2rem; font-weight: 700; color: var(--pure-white);">Sport for social
+            change.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-red" aria-label="Get Involved with iZi">Get Involved <i
+                data-lucide="arrow-right"
+                style="width:18px;height:18px;margin-left:0.5rem;vertical-align:-2px;"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPACER for ScrollTrigger pinning -->
+    <div class="hero-spacer"></div>
+
+    <!-- IMPACT & STATISTICS SECTION -->
+    <section id="impact" class="impact-section section-padding bg-deep-black text-white"
+      style="position: relative; z-index: 10;">
+      <div class="container-large">
+        <div class="stats-header" style="margin-bottom: 3rem; text-align: left;">
+          <h2 style="font-size: 2.5rem; font-weight: 800;">Since 2018. we have...</h2>
+        </div>
+
+        <style>
+          .stat-bento-card {
+            perspective: 1000px;
+            width: 100%;
+            height: 100%;
+            min-height: 280px;
+            background: transparent;
+          }
+
+          .stat-bento-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform-style: preserve-3d;
+          }
+
+          .stat-bento-card:hover .stat-bento-inner {
+            transform: rotateY(180deg);
+          }
+
+          .stat-bento-front,
+          .stat-bento-back {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            padding: 3rem 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            box-sizing: border-box;
+          }
+
+          .stat-bento-front {
+            background: var(--deep-black);
+          }
+
+          .stat-bento-back {
+            background: #111;
+            transform: rotateY(180deg);
+          }
+
+          .stat-progress-bg {
+            width: 100%;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+            margin-top: 0.5rem;
+            overflow: hidden;
+          }
+
+          .stat-progress-fill {
+            height: 100%;
+            background: var(--izi-red);
+            width: 0%;
+            border-radius: 2px;
+            transition: width 1s cubic-bezier(0.16, 1, 0.3, 1) 0.3s;
+          }
+
+          .stat-bento-card:hover .stat-progress-fill {
+            width: var(--bar-width);
+          }
+
+          .stat-icon {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            opacity: 0.15;
+            width: 48px;
+            height: 48px;
+            color: white;
+            transition: all 0.4s ease;
+          }
+        </style>
+
+        <div
+          style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1px; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.15); border-radius: 16px; overflow: hidden; margin-bottom: 3rem;">
+
+          <!-- 1 -->
+          <div class="stat-bento-card">
+            <div class="stat-bento-inner">
+              <div class="stat-bento-front">
+                <i data-lucide="users" class="stat-icon"></i>
+                <h3
+                  style="font-size: 4rem; font-weight: 900; margin-bottom: 0.5rem; color: var(--pure-white); line-height: 1; letter-spacing: -2px;">
+                  25,000<span style="color: var(--izi-red);">+</span></h3>
+                <p
+                  style="font-size: 1.1rem; text-transform: uppercase; font-weight: 800; color: #888; letter-spacing: 1px; margin: 0;">
+                  Kids and youth reached</p>
+              </div>
+              <div class="stat-bento-back">
+                <p style="font-size: 1.05rem; color: #ccc; line-height: 1.6; margin-bottom: 2rem; margin-top: 0;">
+                  Inspiring the next generation through inclusive play and structured sports programs.</p>
+                <div style="width: 100%; margin-top: auto;">
+                  <div
+                    style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: bold; color: #888; text-transform: uppercase;">
+                    <span>Impact Scale</span>
+                    <span style="color: var(--pure-white);">95%</span>
+                  </div>
+                  <div class="stat-progress-bg">
+                    <div class="stat-progress-fill" style="--bar-width: 95%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2 -->
+          <div class="stat-bento-card">
+            <div class="stat-bento-inner">
+              <div class="stat-bento-front">
+                <i data-lucide="graduation-cap" class="stat-icon"></i>
+                <h3
+                  style="font-size: 4rem; font-weight: 900; margin-bottom: 0.5rem; color: var(--pure-white); line-height: 1; letter-spacing: -2px;">
+                  90<span style="color: var(--izi-red);">+</span></h3>
+                <p
+                  style="font-size: 1.1rem; text-transform: uppercase; font-weight: 800; color: #888; letter-spacing: 1px; margin: 0;">
+                  Trained Trainers</p>
+              </div>
+              <div class="stat-bento-back">
+                <p style="font-size: 1.05rem; color: #ccc; line-height: 1.6; margin-bottom: 2rem; margin-top: 0;">
+                  Equipping local leaders, educators, and coaches with our unique methodology.</p>
+                <div style="width: 100%; margin-top: auto;">
+                  <div
+                    style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: bold; color: #888; text-transform: uppercase;">
+                    <span>Capacity Built</span>
+                    <span style="color: var(--pure-white);">85%</span>
+                  </div>
+                  <div class="stat-progress-bg">
+                    <div class="stat-progress-fill" style="--bar-width: 85%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 -->
+          <div class="stat-bento-card">
+            <div class="stat-bento-inner">
+              <div class="stat-bento-front">
+                <i data-lucide="star" class="stat-icon"></i>
+                <h3
+                  style="font-size: 4rem; font-weight: 900; margin-bottom: 0.5rem; color: var(--pure-white); line-height: 1; letter-spacing: -2px;">
+                  10<span style="color: var(--izi-red);">.</span></h3>
+                <p
+                  style="font-size: 1.1rem; text-transform: uppercase; font-weight: 800; color: #888; letter-spacing: 1px; margin: 0;">
+                  Festivals</p>
+              </div>
+              <div class="stat-bento-back">
+                <p style="font-size: 1.05rem; color: #ccc; line-height: 1.6; margin-bottom: 2rem; margin-top: 0;">
+                  Large-scale inclusive sporting events uniting communities across the region.</p>
+                <div style="width: 100%; margin-top: auto;">
+                  <div
+                    style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: bold; color: #888; text-transform: uppercase;">
+                    <span>Community Engagement</span>
+                    <span style="color: var(--pure-white);">100%</span>
+                  </div>
+                  <div class="stat-progress-bg">
+                    <div class="stat-progress-fill" style="--bar-width: 100%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 -->
+          <div class="stat-bento-card">
+            <div class="stat-bento-inner">
+              <div class="stat-bento-front">
+                <i data-lucide="heart" class="stat-icon"></i>
+                <h3
+                  style="font-size: 4rem; font-weight: 900; margin-bottom: 0.5rem; color: var(--pure-white); line-height: 1; letter-spacing: -2px;">
+                  800<span style="color: var(--izi-red);">+</span></h3>
+                <p
+                  style="font-size: 1.1rem; text-transform: uppercase; font-weight: 800; color: #888; letter-spacing: 1px; margin: 0;">
+                  Girls in GFF</p>
+              </div>
+              <div class="stat-bento-back">
+                <p style="font-size: 1.05rem; color: #ccc; line-height: 1.6; margin-bottom: 2rem; margin-top: 0;">
+                  Breaking barriers by empowering girls through dedicated football festivals.</p>
+                <div style="width: 100%; margin-top: auto;">
+                  <div
+                    style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: bold; color: #888; text-transform: uppercase;">
+                    <span>Female Participation</span>
+                    <span style="color: var(--pure-white);">90%</span>
+                  </div>
+                  <div class="stat-progress-bg">
+                    <div class="stat-progress-fill" style="--bar-width: 90%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5 -->
+          <div class="stat-bento-card">
+            <div class="stat-bento-inner">
+              <div class="stat-bento-front">
+                <i data-lucide="globe" class="stat-icon"></i>
+                <h3
+                  style="font-size: 4rem; font-weight: 900; margin-bottom: 0.5rem; color: var(--pure-white); line-height: 1; letter-spacing: -2px;">
+                  100<span style="color: var(--izi-red);">+</span></h3>
+                <p
+                  style="font-size: 1.1rem; text-transform: uppercase; font-weight: 800; color: #888; letter-spacing: 1px; margin: 0;">
+                  Communities reached</p>
+              </div>
+              <div class="stat-bento-back">
+                <p style="font-size: 1.05rem; color: #ccc; line-height: 1.6; margin-bottom: 2rem; margin-top: 0;">
+                  Spreading values of equality and inclusion in urban and rural areas alike.</p>
+                <div style="width: 100%; margin-top: auto;">
+                  <div
+                    style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: bold; color: #888; text-transform: uppercase;">
+                    <span>National Reach</span>
+                    <span style="color: var(--pure-white);">100%</span>
+                  </div>
+                  <div class="stat-progress-bg">
+                    <div class="stat-progress-fill" style="--bar-width: 100%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6 -->
+          <div class="stat-bento-card">
+            <div class="stat-bento-inner">
+              <div class="stat-bento-front">
+                <i data-lucide="map-pin" class="stat-icon"></i>
+                <h3
+                  style="font-size: 4rem; font-weight: 900; margin-bottom: 0.5rem; color: var(--pure-white); line-height: 1; letter-spacing: -2px;">
+                  50<span style="color: var(--izi-red);">+</span></h3>
+                <p
+                  style="font-size: 1.1rem; text-transform: uppercase; font-weight: 800; color: #888; letter-spacing: 1px; margin: 0;">
+                  MVT stations visited</p>
+              </div>
+              <div class="stat-bento-back">
+                <p style="font-size: 1.05rem; color: #ccc; line-height: 1.6; margin-bottom: 2rem; margin-top: 0;">Mobile
+                  Vision Teams bringing structured activities directly to remote neighborhoods.</p>
+                <div style="width: 100%; margin-top: auto;">
+                  <div
+                    style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: bold; color: #888; text-transform: uppercase;">
+                    <span>Outreach Goal</span>
+                    <span style="color: var(--pure-white);">80%</span>
+                  </div>
+                  <div class="stat-progress-bg">
+                    <div class="stat-progress-fill" style="--bar-width: 80%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7 -->
+          <div class="stat-bento-card">
+            <div class="stat-bento-inner">
+              <div class="stat-bento-front">
+                <i data-lucide="clock" class="stat-icon"></i>
+                <h3
+                  style="font-size: 4rem; font-weight: 900; margin-bottom: 0.5rem; color: var(--pure-white); line-height: 1; letter-spacing: -2px;">
+                  5,000<span style="color: var(--izi-red);">+</span></h3>
+                <p
+                  style="font-size: 1.1rem; text-transform: uppercase; font-weight: 800; color: #888; letter-spacing: 1px; margin: 0;">
+                  Hours Played</p>
+              </div>
+              <div class="stat-bento-back">
+                <p style="font-size: 1.05rem; color: #ccc; line-height: 1.6; margin-bottom: 2rem; margin-top: 0;">Safe,
+                  joyful, and educational time spent on the pitch building friendships.</p>
+                <div style="width: 100%; margin-top: auto;">
+                  <div
+                    style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: bold; color: #888; text-transform: uppercase;">
+                    <span>Active Play Rate</span>
+                    <span style="color: var(--pure-white);">95%</span>
+                  </div>
+                  <div class="stat-progress-bg">
+                    <div class="stat-progress-fill" style="--bar-width: 95%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8 -->
+          <div class="stat-bento-card">
+            <div class="stat-bento-inner">
+              <div class="stat-bento-front">
+                <i data-lucide="handshake" class="stat-icon"></i>
+                <h3
+                  style="font-size: 4rem; font-weight: 900; margin-bottom: 0.5rem; color: var(--pure-white); line-height: 1; letter-spacing: -2px;">
+                  20<span style="color: var(--izi-red);">+</span></h3>
+                <p
+                  style="font-size: 1.1rem; text-transform: uppercase; font-weight: 800; color: #888; letter-spacing: 1px; margin: 0;">
+                  Partnerships</p>
+              </div>
+              <div class="stat-bento-back">
+                <p style="font-size: 1.05rem; color: #ccc; line-height: 1.6; margin-bottom: 2rem; margin-top: 0;">
+                  Collaborating with municipalities, NGOs, and sports clubs for sustainable change.</p>
+                <div style="width: 100%; margin-top: auto;">
+                  <div
+                    style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: bold; color: #888; text-transform: uppercase;">
+                    <span>Network Expansion</span>
+                    <span style="color: var(--pure-white);">75%</span>
+                  </div>
+                  <div class="stat-progress-bg">
+                    <div class="stat-progress-fill" style="--bar-width: 75%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT IZI SECTION -->
+    <section id="about-intro" class="section-padding bg-dark-gray text-white">
+      <div class="container-large" style="text-align: center;">
+        <h2
+          style="font-size: 3.5rem; font-weight: 900; letter-spacing: -1px; margin-bottom: 2rem; color: var(--pure-white);">
+          About IZI</h2>
+        <p style="font-size: 1.5rem; margin: 0 auto 2rem auto; max-width: 900px; line-height: 1.6;">Igrajmo Zajedno
+          Inicijativa (IZI) works at the intersection of sport, youth and community development.</p>
+        <a href="/about" class="btn btn-red" style="display: inline-flex;">Read more about us</a>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL SECTION -->
+    <section class="section-padding bg-pure-white text-dark">
+      <div class="container-large" style="text-align: center;">
+        <i data-lucide="quote"
+          style="width: 48px; height: 48px; color: var(--izi-red); margin-bottom: 2rem; opacity: 0.8;"></i>
+        <h3
+          style="font-size: 2.25rem; font-weight: 800; line-height: 1.5; max-width: 1000px; margin: 0 auto 2rem; color: var(--deep-black); font-style: italic;">
+          "iZi didn't just provide resources – they believed in us and gave us the tools to transform our own
+          communities. That's the real power of their work."
+        </h3>
+        <p
+          style="font-size: 1.1rem; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; color: var(--dark-gray);">
+          — Collective testimonial from program graduates
+        </p>
+      </div>
+    </section>
+
+    <!-- NEWS SLIDER SECTION -->
+    <section id="news-slider" class="section-padding bg-deep-black text-white">
+      <div class="container-large">
+        <h2 class="section-badge">Latest News</h2>
+        <div class="swiper newsSwiper" style="padding-bottom: 3rem; overflow: visible;">
+          <div class="swiper-wrapper">
+            <!-- Slide 1 -->
+            <div class="swiper-slide">
+              <div style="background: var(--dark-gray); padding: 2.5rem; border-radius: 8px; height: 100%;">
+                <p
+                  style="font-size: 0.9rem; color: #888; margin-bottom: 0.5rem; display:flex; align-items:center; gap:0.5rem;">
+                  <i data-lucide="calendar" style="width:14px;height:14px;"></i> October 12, 2025
+                </p>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Game Changers workshop in Sarajevo</h3>
+                <p style="margin-bottom: 1.5rem; opacity: 0.8;">Youth leaders from across the region gathered in
+                  Sarajevo for a 3-day intensive workshop focused on community organizing through football...</p>
+                <a href="#"
+                  style="color: var(--izi-red); text-transform: uppercase; font-weight: bold; font-size: 0.9rem;">Read
+                  more &rarr;</a>
+              </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="swiper-slide">
+              <div style="background: var(--dark-gray); padding: 2.5rem; border-radius: 8px; height: 100%;">
+                <p
+                  style="font-size: 0.9rem; color: #888; margin-bottom: 0.5rem; display:flex; align-items:center; gap:0.5rem;">
+                  <i data-lucide="calendar" style="width:14px;height:14px;"></i> September 2025
+                </p>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">EWOS 2025 Activities</h3>
+                <p style="margin-bottom: 1.5rem; opacity: 0.8;">We activated multiple communities during the European
+                  Week of Sport with events focusing on gender equality and inclusion...</p>
+                <a href="#"
+                  style="color: var(--izi-red); text-transform: uppercase; font-weight: bold; font-size: 0.9rem;">Read
+                  more <i data-lucide="arrow-right"
+                    style="width:16px;height:16px;vertical-align:-2px;margin-left:4px;"></i></a>
+              </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="swiper-slide">
+              <div style="background: var(--dark-gray); padding: 2.5rem; border-radius: 8px; height: 100%;">
+                <p
+                  style="font-size: 0.9rem; color: #888; margin-bottom: 0.5rem; display:flex; align-items:center; gap:0.5rem;">
+                  <i data-lucide="calendar" style="width:14px;height:14px;"></i> July 2025
+                </p>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">3x3 Streetball Camp</h3>
+                <p style="margin-bottom: 1.5rem; opacity: 0.8;">The first 3x3 Streetball Camp brought together more than
+                  150 young participants aged 14 to 16 from Bosnia and Herzegovina, Croatia, Serbia and Montenegro...
+                </p>
+                <a href="#"
+                  style="color: var(--izi-red); text-transform: uppercase; font-weight: bold; font-size: 0.9rem;">Read
+                  more <i data-lucide="arrow-right"
+                    style="width:16px;height:16px;vertical-align:-2px;margin-left:4px;"></i></a>
+              </div>
+            </div>
+            <!-- Slide 4 -->
+            <div class="swiper-slide">
+              <div style="background: var(--dark-gray); padding: 2.5rem; border-radius: 8px; height: 100%;">
+                <p
+                  style="font-size: 0.9rem; color: #888; margin-bottom: 0.5rem; display:flex; align-items:center; gap:0.5rem;">
+                  <i data-lucide="calendar" style="width:14px;height:14px;"></i> March 2025
+                </p>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Football for Unity</h3>
+                <p style="margin-bottom: 1.5rem; opacity: 0.8;">Promoting social inclusion of refugee and marginalized
+                  children through football in collaboration with FSCG and UNHCR...</p>
+                <a href="#"
+                  style="color: var(--izi-red); text-transform: uppercase; font-weight: bold; font-size: 0.9rem;">Read
+                  more <i data-lucide="arrow-right"
+                    style="width:16px;height:16px;vertical-align:-2px;margin-left:4px;"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE MAP SECTION -->
+    <section id="locations" class="map-section section-padding">
+      <div class="container-large">
+        <div class="map-header">
+          <h2 class="section-title">Our footprint across<br>Europe</h2>
+        </div>
+
+        <div class="map-wrapper" aria-label="Map of BiH showing iZi project locations" role="region">
+          <div id="map"></div>
+        </div>
+    </section>
+
+    <!-- GET INVOLVED SECTION -->
+    <section id="get-involved" class="section-padding text-deep-black"
+      style="position: relative; z-index: 10; background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url('https://i.ibb.co/Jj158hPG/IMG-0061-edited.jpg') center/cover no-repeat;">
+      <div class="container-large">
+        <div style="text-align: center; margin-bottom: 4rem;">
+          <h2
+            style="font-size: 4rem; font-weight: 900; letter-spacing: -1.5px; margin-bottom: 1rem; color: var(--deep-black);">
+            Get Involved</h2>
+          <h3
+            style="font-size: 2rem; max-width: 800px; margin: 0 auto; line-height: 1.4; color: var(--dark-gray); font-weight: 500;">
+            Join us in creating inclusive communities through sport</h3>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+
+          <div
+            style="background: rgba(248, 249, 250, 0.9); padding: 2.5rem; border-radius: 8px; display: flex; flex-direction: column; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+            <i data-lucide="users" style="width:32px;height:32px;margin-bottom:1.5rem;color:var(--deep-black);"></i>
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--deep-black);">Volunteer at events</h4>
+            <p style="font-size: 1.1rem; opacity: 0.9; margin-bottom: 2rem; color: #444;">Join us on the field and help
+              make our
+              events inclusive and impactful.</p>
+            <a href="#" data-modal-target="#modal-volunteer" class="btn"
+              style="margin-top: auto; border: 2px solid var(--deep-black); color: var(--deep-black); background: transparent; align-self: flex-start; text-transform: uppercase; font-size: 0.8rem; font-weight: bold;">Sign
+              up</a>
+          </div>
+
+          <div
+            style="background: rgba(248, 249, 250, 0.9); padding: 2.5rem; border-radius: 8px; display: flex; flex-direction: column; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+            <i data-lucide="graduation-cap"
+              style="width:32px;height:32px;margin-bottom:1.5rem;color:var(--deep-black);"></i>
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--deep-black);">Host a training at your club
+            </h4>
+            <p style="font-size: 1.1rem; opacity: 0.9; margin-bottom: 2rem; color: #444;">Bring inclusive football
+              sessions to your
+              community.</p>
+            <a href="#" data-modal-target="#modal-host-training" class="btn"
+              style="margin-top: auto; border: 2px solid var(--deep-black); color: var(--deep-black); background: transparent; align-self: flex-start; text-transform: uppercase; font-size: 0.8rem; font-weight: bold;">Request
+              a session</a>
+          </div>
+
+          <div
+            style="background: rgba(248, 249, 250, 0.9); padding: 2.5rem; border-radius: 8px; display: flex; flex-direction: column; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+            <i data-lucide="shirt" style="width:32px;height:32px;margin-bottom:1.5rem;color:var(--deep-black);"></i>
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--deep-black);">Support with equipment</h4>
+            <p style="font-size: 1.1rem; opacity: 0.9; margin-bottom: 2rem; color: #444;">Donate gear so more youth can
+              participate.
+            </p>
+            <a href="#" data-modal-target="#modal-donate-gear" class="btn"
+              style="margin-top: auto; border: 2px solid var(--deep-black); color: var(--deep-black); background: transparent; align-self: flex-start; text-transform: uppercase; font-size: 0.8rem; font-weight: bold;">Donate
+              gear</a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- GET INVOLVED MODALS -->
+      <!-- Volunteer Modal -->
+      <div id="modal-volunteer" class="modal-overlay">
+        <div class="modal-content" style="max-width: 600px;">
+          <button class="modal-close"><i data-lucide="x"></i></button>
+          <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--izi-red);">Volunteer at events</h3>
+          <p style="margin-bottom: 2rem; color: #fff; opacity: 0.9;">Please fill out the form below to register as a
+            volunteer.</p>
+          <form class="contact-form" action="#" method="POST">
+            <input type="hidden" name="subject" value="Volunteer Application">
+            <div class="form-group full-width" style="margin-bottom: 1rem;">
+              <input type="text" name="name" placeholder="Name" required
+                style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white; border-radius: 4px;">
+            </div>
+            <div class="form-group full-width" style="margin-bottom: 1rem;">
+              <input type="email" name="email" placeholder="Email" required
+                style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white; border-radius: 4px;">
+            </div>
+            <div class="form-group full-width" style="margin-bottom: 1.5rem;">
+              <textarea name="message" rows="4" placeholder="Why do you want to volunteer?" required
+                style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white; border-radius: 4px;"></textarea>
+            </div>
+            <button type="submit" class="btn btn-red"
+              style="color: white !important; display: block; margin: 0 auto; width: fit-content; padding-left: 3rem; padding-right: 3rem;">Submit
+              Application</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Host Training Modal -->
+      <div id="modal-host-training" class="modal-overlay">
+        <div class="modal-content" style="max-width: 600px;">
+          <button class="modal-close"><i data-lucide="x"></i></button>
+          <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--izi-red);">Host a training</h3>
+          <p style="margin-bottom: 2rem; color: #fff; opacity: 0.9;">Bring inclusive football sessions to your
+            community.</p>
+          <form class="contact-form" action="#" method="POST">
+            <input type="hidden" name="subject" value="Host a Training">
+            <div class="form-group full-width" style="margin-bottom: 1rem;">
+              <input type="text" name="club_name" placeholder="Club/Organization Name" required
+                style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white; border-radius: 4px;">
+            </div>
+            <div class="form-group full-width" style="margin-bottom: 1rem;">
+              <input type="email" name="email" placeholder="Contact Email" required
+                style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white; border-radius: 4px;">
+            </div>
+            <div class="form-group full-width" style="margin-bottom: 1.5rem;">
+              <textarea name="message" rows="4" placeholder="Tell us more about your club and training needs" required
+                style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white; border-radius: 4px;"></textarea>
+            </div>
+            <button type="submit" class="btn btn-red"
+              style="color: white !important; display: block; margin: 0 auto; width: fit-content; padding-left: 3rem; padding-right: 3rem;">Request
+              a
+              Session</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Donate Gear Modal -->
+      <div id="modal-donate-gear" class="modal-overlay">
+        <div class="modal-content" style="max-width: 600px;">
+          <button class="modal-close"><i data-lucide="x"></i></button>
+          <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--izi-red);">Support with equipment</h3>
+          <p style="margin-bottom: 2rem; color: #fff; opacity: 0.9;">Donate gear so more youth can participate.</p>
+          <form class="contact-form" action="#" method="POST">
+            <input type="hidden" name="subject" value="Equipment Donation">
+            <div class="form-group full-width" style="margin-bottom: 1rem;">
+              <input type="text" name="name" placeholder="Name / Organization" required
+                style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white; border-radius: 4px;">
+            </div>
+            <div class="form-group full-width" style="margin-bottom: 1rem;">
+              <input type="email" name="email" placeholder="Contact Email" required
+                style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white; border-radius: 4px;">
+            </div>
+            <div class="form-group full-width" style="margin-bottom: 1.5rem;">
+              <textarea name="message" rows="4" placeholder="What kind of gear would you like to donate?" required
+                style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white; border-radius: 4px;"></textarea>
+            </div>
+            <button type="submit" class="btn btn-red"
+              style="color: white !important; display: block; margin: 0 auto; width: fit-content; padding-left: 3rem; padding-right: 3rem;">Offer
+              Donation</button>
+          </form>
+        </div>
+      </div>
+
+    </section>
+
+
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <footer id="contact" class="global-footer" style="background: #111;">
+    <div class="container-large">
+      <div class="footer-grid">
+
+        <!-- Contact Info -->
+        <div class="footer-contact">
+          <h2 class="footer-heading">Get in Touch</h2>
+          <address class="contact-details">
+            <p><a href="mailto:office@izi.ba" style="display:flex;align-items:center;gap:0.5rem;"><i data-lucide="mail"
+                  style="width:18px;height:18px;"></i> office@izi.ba</a></p>
+            <p style="display:flex;align-items:center;gap:0.5rem;margin-top:0.5rem;"><i data-lucide="map-pin"
+                style="width:18px;height:18px;"></i> Sarajevo, Bosnia and Herzegovina</p>
+          </address>
+          <div class="social-links" style="margin-top:2rem;">
+            <a href="https://www.instagram.com/izi.inicijativa/" target="_blank" aria-label="Instagram"
+              style="display:flex;align-items:center;gap:0.5rem;"><i data-lucide="instagram"
+                style="width:20px;height:20px;"></i> Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"
+              style="display:flex;align-items:center;gap:0.5rem;"><i data-lucide="facebook"
+                style="width:20px;height:20px;"></i> Facebook</a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="footer-form-container">
+          <form class="contact-form" action="#" method="POST">
+            <div class="form-group">
+              <label for="name" class="sr-only">Name</label>
+              <input type="text" id="name" name="name" placeholder="Name" required aria-required="true">
+            </div>
+            <div class="form-group">
+              <label for="email" class="sr-only">Email</label>
+              <input type="email" id="email" name="email" placeholder="Email" required aria-required="true">
+            </div>
+            <div class="form-group full-width">
+              <label for="message" class="sr-only">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Message" required
+                aria-required="true"></textarea>
+            </div>
+            <button type="submit" class="btn btn-red form-submit" style="color: white !important;">Send Message <i
+                data-lucide="send" style="width:16px;height:16px;margin-left:0.5rem;vertical-align:-2px;"></i></button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Legal & Copyright -->
+      <div class="footer-bottom">
+        <p class="microcopy">Built with communities across Bosnia and Herzegovina. &copy; 2026 iZi Initiative. All
+          rights reserved.</p>
+        <div class="legal-links">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/transparency">Transparency</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP Core & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <!-- Initialize Lucide Icons -->
+  <script>
+    lucide.createIcons();
+  </script>
+
+  <!-- Custom JS -->
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transparency - iZi Initiative</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-deep-black text-white">
+
+  <!-- HEADER -->
+  <header class="site-header" style="background:var(--deep-black);">
+    <div class="header-inner container-large">
+      <div class="logo">
+        <a href="/">iZi Initiative</a>
+      </div>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="/about">Who We Are</a></li>
+          <li><a href="/work">What We Do</a></li>
+          <li><a href="/projects">Projects</a></li>
+          <li><a href="/stories">Success Stories</a></li>
+          <li><a href="/news">News</a></li>
+          <li><a href="/partners">Partners</a></li>
+          <li><a href="/resources">Resources</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a href="#contact" class="btn btn-red" aria-label="Get Involved with iZi">Get Involved <i data-lucide="arrow-right" style="width:16px;height:16px;margin-left:0.5rem;vertical-align:-2px;"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: var(--header-height);">
+    <section class="page-header" style="background:var(--deep-black); border-bottom: 1px solid #222; padding: 6rem 0 3rem;">
+       <div class="container-large">
+          <h1 style="font-size: clamp(3rem, 6vw, 5rem); color: var(--pure-white);">Transparency</h1>
+       </div>
+    </section>
+    
+    <section class='section-padding bg-deep-black text-white'><div class='container-large'><p>Annual summary of activities and partners. Commitment to open reporting.</p></div></section>
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <footer id="contact" class="global-footer">
+    <div class="container-large">
+      <div class="footer-grid">
+        
+        <!-- Contact Info -->
+        <div class="footer-contact">
+          <h2 class="footer-heading">Get in Touch</h2>
+          <address class="contact-details">
+            <p><a href="mailto:office@izi.ba" style="display:flex;align-items:center;gap:0.5rem;"><i data-lucide="mail" style="width:18px;height:18px;"></i> office@izi.ba</a></p>
+            <p style="display:flex;align-items:center;gap:0.5rem;margin-top:0.5rem;"><i data-lucide="map-pin" style="width:18px;height:18px;"></i> Sarajevo, Bosnia and Herzegovina</p>
+          </address>
+          <div class="social-links" style="margin-top:2rem;">
+            <a href="https://www.instagram.com/izi.inicijativa/" target="_blank" aria-label="Instagram" style="display:flex;align-items:center;gap:0.5rem;"><i data-lucide="instagram" style="width:20px;height:20px;"></i> Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook" style="display:flex;align-items:center;gap:0.5rem;"><i data-lucide="facebook" style="width:20px;height:20px;"></i> Facebook</a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="footer-form-container">
+          <form class="contact-form" action="#" method="POST">
+            <div class="form-group">
+              <label for="name" class="sr-only">Name</label>
+              <input type="text" id="name" name="name" placeholder="Name" required aria-required="true">
+            </div>
+            <div class="form-group">
+              <label for="email" class="sr-only">Email</label>
+              <input type="email" id="email" name="email" placeholder="Email" required aria-required="true">
+            </div>
+             <div class="form-group full-width">
+              <label for="message" class="sr-only">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Message" required aria-required="true"></textarea>
+            </div>
+            <button type="submit" class="btn btn-red form-submit" style="color:white !important;">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Legal & Copyright -->
+      <div class="footer-bottom">
+        <p class="microcopy">Built with communities across Bosnia and Herzegovina. &copy; 2026 iZi Initiative. All rights reserved.</p>
+        <div class="legal-links">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/transparency">Transparency</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
